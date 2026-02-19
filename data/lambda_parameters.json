@@ -1,0 +1,14 @@
+{
+  "method": "weighted_average",
+  "weights": {
+    "google_trends": 0.35,
+    "arxiv_papers": 0.3,
+    "news_coverage": 0.2,
+    "event_impact": 0.15
+  },
+  "base_lambda": 0.02026439761896067,
+  "final_lambda": 0.5755535371257287,
+  "growth_rate": 0.015424698319632443,
+  "best_fit": "logistic",
+  "best_r2": 0.8466675266721663
+}

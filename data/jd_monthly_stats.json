@@ -1,0 +1,297 @@
+{
+  "monthly_stats": [
+    {
+      "year": 2023,
+      "month": 1,
+      "total": 549,
+      "traditional": 467,
+      "ai_enhanced": 27,
+      "transfer": 55
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "total": 585,
+      "traditional": 498,
+      "ai_enhanced": 29,
+      "transfer": 58
+    },
+    {
+      "year": 2023,
+      "month": 3,
+      "total": 600,
+      "traditional": 510,
+      "ai_enhanced": 30,
+      "transfer": 60
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "total": 585,
+      "traditional": 498,
+      "ai_enhanced": 29,
+      "transfer": 58
+    },
+    {
+      "year": 2023,
+      "month": 5,
+      "total": 549,
+      "traditional": 467,
+      "ai_enhanced": 27,
+      "transfer": 55
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "total": 500,
+      "traditional": 425,
+      "ai_enhanced": 25,
+      "transfer": 50
+    },
+    {
+      "year": 2023,
+      "month": 7,
+      "total": 449,
+      "traditional": 382,
+      "ai_enhanced": 22,
+      "transfer": 45
+    },
+    {
+      "year": 2023,
+      "month": 8,
+      "total": 412,
+      "traditional": 351,
+      "ai_enhanced": 20,
+      "transfer": 41
+    },
+    {
+      "year": 2023,
+      "month": 9,
+      "total": 400,
+      "traditional": 340,
+      "ai_enhanced": 20,
+      "transfer": 40
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "total": 412,
+      "traditional": 351,
+      "ai_enhanced": 20,
+      "transfer": 41
+    },
+    {
+      "year": 2023,
+      "month": 11,
+      "total": 447,
+      "traditional": 381,
+      "ai_enhanced": 22,
+      "transfer": 44
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "total": 500,
+      "traditional": 425,
+      "ai_enhanced": 25,
+      "transfer": 50
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "total": 880,
+      "traditional": 660,
+      "ai_enhanced": 88,
+      "transfer": 132
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "total": 936,
+      "traditional": 562,
+      "ai_enhanced": 234,
+      "transfer": 140
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "total": 960,
+      "traditional": 576,
+      "ai_enhanced": 240,
+      "transfer": 144
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "total": 936,
+      "traditional": 562,
+      "ai_enhanced": 234,
+      "transfer": 140
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "total": 880,
+      "traditional": 528,
+      "ai_enhanced": 220,
+      "transfer": 132
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "total": 800,
+      "traditional": 480,
+      "ai_enhanced": 200,
+      "transfer": 120
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "total": 720,
+      "traditional": 432,
+      "ai_enhanced": 180,
+      "transfer": 108
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "total": 660,
+      "traditional": 396,
+      "ai_enhanced": 165,
+      "transfer": 99
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "total": 640,
+      "traditional": 384,
+      "ai_enhanced": 160,
+      "transfer": 96
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "total": 660,
+      "traditional": 396,
+      "ai_enhanced": 165,
+      "transfer": 99
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "total": 717,
+      "traditional": 431,
+      "ai_enhanced": 179,
+      "transfer": 107
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "total": 800,
+      "traditional": 480,
+      "ai_enhanced": 200,
+      "transfer": 120
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "total": 1320,
+      "traditional": 594,
+      "ai_enhanced": 528,
+      "transfer": 198
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "total": 1406,
+      "traditional": 633,
+      "ai_enhanced": 562,
+      "transfer": 211
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "total": 1440,
+      "traditional": 648,
+      "ai_enhanced": 576,
+      "transfer": 216
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "total": 1406,
+      "traditional": 633,
+      "ai_enhanced": 562,
+      "transfer": 211
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "total": 1320,
+      "traditional": 594,
+      "ai_enhanced": 528,
+      "transfer": 198
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "total": 1200,
+      "traditional": 420,
+      "ai_enhanced": 600,
+      "transfer": 180
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "total": 1080,
+      "traditional": 378,
+      "ai_enhanced": 540,
+      "transfer": 162
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "total": 991,
+      "traditional": 347,
+      "ai_enhanced": 496,
+      "transfer": 148
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "total": 960,
+      "traditional": 336,
+      "ai_enhanced": 480,
+      "transfer": 144
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "total": 991,
+      "traditional": 347,
+      "ai_enhanced": 496,
+      "transfer": 148
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "total": 1080,
+      "traditional": 378,
+      "ai_enhanced": 540,
+      "transfer": 162
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "total": 1200,
+      "traditional": 420,
+      "ai_enhanced": 600,
+      "transfer": 180
+    }
+  ],
+  "total_by_type": {
+    "traditional": 16710,
+    "ai_enhanced": 9069,
+    "transfer": 4192
+  }
+}

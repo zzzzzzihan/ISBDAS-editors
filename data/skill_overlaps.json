@@ -1,0 +1,17 @@
+{
+  "traditional_vs_ai_enhanced": {
+    "avg_similarity": 0.11809447885447885,
+    "std_similarity": 0.08244132279477301,
+    "sample_size": 10000
+  },
+  "traditional_vs_transfer": {
+    "avg_similarity": 0.17040652597402597,
+    "std_similarity": 0.10675225843185843,
+    "sample_size": 10000
+  },
+  "ai_enhanced_vs_transfer": {
+    "avg_similarity": 0.13369794538794538,
+    "std_similarity": 0.08177290757069797,
+    "sample_size": 10000
+  }
+}
